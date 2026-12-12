@@ -32,3 +32,5 @@
 
 - GitHub: <https://github.com/white100big/OPCT-OS-v1.0.71_Manual.git>
 - Email: `baekahm@gmail.com`
+- YouTube: <https://www.youtube.com/@AIStudent-Lab>
+- Instagram: <https://www.instagram.com/aistudent_lab>
